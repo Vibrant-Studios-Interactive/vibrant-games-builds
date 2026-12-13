@@ -1,5 +1,5 @@
 {
-	"version": "0.37",
+	"version": "0.38",
 	"files": [
 		{
 			"path": "VOID.exe",
@@ -9,9 +9,9 @@
 		},
 		{
 			"path": "VOID.pck",
-			"size": 20856056,
-			"sha256": "38a7d259ecc5e3ce90ae1ae6ad230110ba1fd82029d4715310f91ee09f70d14e",
-			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/void-0.37/38a7d259ecc5e3ce-VOID.pck"
+			"size": 21266184,
+			"sha256": "2951e5c52e00b73e7f433b98bf33da13cf9b4f2f267f4e85ccf645fdf9d7bc11",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/void-0.38/2951e5c52e00b73e-VOID.pck"
 		}
 	]
 }
