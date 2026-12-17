@@ -1,11 +1,11 @@
 {
-	"version": "2026.12.16.225627",
+	"version": "2026.12.17.192640",
 	"files": [
 		{
 			"path": "library.json",
-			"size": 1511,
-			"sha256": "cec56fcdf3d1bbffc5a1916cf24572f11756ecec0dda9570dad3bc1b35785aab",
-			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/content-2026.12.12.162936/cec56fcdf3d1bbff-library.json"
+			"size": 1709,
+			"sha256": "b3fc1f7aec61796ac9c1b16ef872dd4007e0940fd2c5a28e2e47aef5d89fdc9e",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/content-2026.12.17.192640/b3fc1f7aec61796a-library.json"
 		},
 		{
 			"path": "news.json",
@@ -15,9 +15,9 @@
 		},
 		{
 			"path": "art/meadow_landlord/hero.webp",
-			"size": 187002,
-			"sha256": "e1ce1fed40729be2906a6ce71711351cf7233709b18158332ca6d39f7bb18bd0",
-			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/content-2026.12.12.162936/e1ce1fed40729be2-hero.webp"
+			"size": 93142,
+			"sha256": "4ae9e3abffbb79d1a498e958777374ed14c7e0f240fb97fb2c3fc4d8ebb77422",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/content-2026.12.17.192640/4ae9e3abffbb79d1-hero.webp"
 		},
 		{
 			"path": "art/meadow_landlord/icon.png",
@@ -27,9 +27,9 @@
 		},
 		{
 			"path": "art/roguehunt/hero.webp",
-			"size": 336010,
-			"sha256": "9c1cfcbc114d03fb2641940a1a37c4c28ffc955daf67c43db42c33b9521a469e",
-			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/content-2026.12.12.162936/9c1cfcbc114d03fb-hero.webp"
+			"size": 275952,
+			"sha256": "b52f67f9052be7cf2b9c2d36c8dbdede5012092888215b2ba5dee7dab68e9bce",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/content-2026.12.17.192640/b52f67f9052be7cf-hero.webp"
 		},
 		{
 			"path": "art/roguehunt/icon.png",
@@ -39,9 +39,9 @@
 		},
 		{
 			"path": "art/void/hero.webp",
-			"size": 222440,
-			"sha256": "be1df43b49c8a4f59c0701900a6b2203d8f17dba5dc4a29f5f604273c42f1c34",
-			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/content-2026.12.12.162936/be1df43b49c8a4f5-hero.webp"
+			"size": 163016,
+			"sha256": "e365271385a51f62947c10f83aa072ba8298879d043511bdc8cd2566aafbfdf9",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/content-2026.12.17.192640/e365271385a51f62-hero.webp"
 		},
 		{
 			"path": "art/void/icon.png",
