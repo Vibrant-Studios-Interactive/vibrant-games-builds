@@ -1,5 +1,5 @@
 {
-	"version": "2026.12.24.161856",
+	"version": "2026.12.26.174836",
 	"files": [
 		{
 			"path": "library.json",
@@ -9,9 +9,9 @@
 		},
 		{
 			"path": "news.json",
-			"size": 2105,
-			"sha256": "b74c06fa746d257abe8dee2a7c8043c04ec183c40a00b9080ae74bc4518a90ba",
-			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/content-2026.12.24.161856/b74c06fa746d257a-news.json"
+			"size": 2279,
+			"sha256": "a92bf07e9949f1b1cdcb6290575dd3756c8b75cb580b975a0a70e23d1e46044c",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/content-2026.12.26.174836/a92bf07e9949f1b1-news.json"
 		},
 		{
 			"path": "art/meadow_landlord/hero.webp",
