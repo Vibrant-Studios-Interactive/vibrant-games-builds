@@ -1,11 +1,11 @@
 {
-	"version": "2026.12.29.160726",
+	"version": "2026.12.30.001805",
 	"files": [
 		{
 			"path": "library.json",
-			"size": 1711,
-			"sha256": "562d4d51a73f5bfe2f43a3606d15885e0700965bce370632b4e09b68a8945973",
-			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/content-2026.12.24.145717/562d4d51a73f5bfe-library.json"
+			"size": 3090,
+			"sha256": "0029a76b38c6dce75d6c0efc5f1bdff54ff49c526c812359704214aafc3628e6",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/content-2026.12.30.001805/0029a76b38c6dce7-library.json"
 		},
 		{
 			"path": "news.json",
