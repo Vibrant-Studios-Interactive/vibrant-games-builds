@@ -1,5 +1,5 @@
 {
-	"version": "0.1.4",
+	"version": "0.1.5",
 	"files": [
 		{
 			"path": "Vibrant Games Launcher.exe",
@@ -9,9 +9,9 @@
 		},
 		{
 			"path": "Vibrant Games Launcher.pck",
-			"size": 8140132,
-			"sha256": "1a4c6b0ebed780acad4921b10221e33dc519b4981cd9bcfe71a9980d91634cff",
-			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/launcher-0.1.4/1a4c6b0ebed780ac-Vibrant_Games_Launcher.pck"
+			"size": 8217240,
+			"sha256": "5b77e22cd9e9539605d9391eafbf3551febe7bfce177dc5824b1222f5ca712b9",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/launcher-0.1.5/5b77e22cd9e95396-Vibrant_Games_Launcher.pck"
 		}
 	]
 }
