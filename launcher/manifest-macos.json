@@ -1,0 +1,48 @@
+{
+	"version": "0.1.5",
+	"files": [
+		{
+			"path": "Contents/Info.plist",
+			"size": 1835,
+			"sha256": "198a5b5e929f763b0c4d4408ebb57a4b1524cc256628f21a07362a4e76c54272",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/launcher-0.1.5/198a5b5e929f763b-Info.plist"
+		},
+		{
+			"path": "Contents/PkgInfo",
+			"size": 9,
+			"sha256": "7e50a30efad50208a173203ced60818d693bb61266b75aa10927d1a2adce80cb",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/launcher-0.1.5/7e50a30efad50208-PkgInfo"
+		},
+		{
+			"path": "Contents/MacOS/Vibrant Games Launcher",
+			"size": 170798704,
+			"sha256": "a151133dd7822afee7dc1dd4f5b7840b9bfe4a78de92d5aeaf17f782ef39bedf",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/launcher-0.1.5/a151133dd7822afe-Vibrant_Games_Launcher",
+			"executable": true
+		},
+		{
+			"path": "Contents/Resources/PrivacyInfo.xcprivacy",
+			"size": 229,
+			"sha256": "0535353bb08c25b8ce5ed9ac7e442a5994f402e0f6cbc4bed668cfc63c2ceac3",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/launcher-0.1.5/0535353bb08c25b8-PrivacyInfo.xcprivacy"
+		},
+		{
+			"path": "Contents/Resources/Vibrant Games Launcher.pck",
+			"size": 8217240,
+			"sha256": "5b77e22cd9e9539605d9391eafbf3551febe7bfce177dc5824b1222f5ca712b9",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/launcher-0.1.5/5b77e22cd9e95396-Vibrant_Games_Launcher.pck"
+		},
+		{
+			"path": "Contents/Resources/icon.icns",
+			"size": 527076,
+			"sha256": "13f4f0af37a7fc8165cc7982c5e7ae1dfa74675a18c18b6aca643e03e415fc31",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/launcher-0.1.5/13f4f0af37a7fc81-icon.icns"
+		},
+		{
+			"path": "Contents/_CodeSignature/CodeResources",
+			"size": 3201,
+			"sha256": "d7273b46399cdc4224043e3dcda5ce7660ce270593cc78dca103dddd40323b1d",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/launcher-0.1.5/d7273b46399cdc42-CodeResources"
+		}
+	]
+}
