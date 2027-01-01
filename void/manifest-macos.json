@@ -1,11 +1,11 @@
 {
-	"version": "0.50",
+	"version": "0.51",
 	"files": [
 		{
 			"path": "VOID.app/Contents/Info.plist",
 			"size": 1775,
-			"sha256": "bb03aa22e07d05eb1a0fd99d0bee0c7332ed742a9b667da64c2fccf1c1d2ae79",
-			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/void-0.50/bb03aa22e07d05eb-Info.plist"
+			"sha256": "19f77937ccae7aa26fdba768cdb9b5aa793c10a443392db1fba615ad8b6f9584",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/void-0.51/19f77937ccae7aa2-Info.plist"
 		},
 		{
 			"path": "VOID.app/Contents/PkgInfo",
@@ -16,8 +16,8 @@
 		{
 			"path": "VOID.app/Contents/MacOS/VOID",
 			"size": 170798704,
-			"sha256": "df4432846a0a34ee5b37d73fd642a50cd4e6ab5023cee6a43229f2726025845a",
-			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/void-0.50/df4432846a0a34ee-VOID",
+			"sha256": "6156ddf88c45feee73ab5cf1b30276c86b0eafa64e5634dce39414a08df77abb",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/void-0.51/6156ddf88c45feee-VOID",
 			"executable": true
 		},
 		{
@@ -28,9 +28,9 @@
 		},
 		{
 			"path": "VOID.app/Contents/Resources/VOID.pck",
-			"size": 25160100,
-			"sha256": "5a45b4ee56905a2981d28a8b16d730ae0d7b231bfcb1b3b34345ae0d961daddc",
-			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/void-0.50/5a45b4ee56905a29-VOID.pck"
+			"size": 25189024,
+			"sha256": "0ee46475c0a0c8f30cd77f1def6d7c2ba6ac765edf91329db13076b101d624d0",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/void-0.51/0ee46475c0a0c8f3-VOID.pck"
 		},
 		{
 			"path": "VOID.app/Contents/Resources/icon.icns",
@@ -41,8 +41,8 @@
 		{
 			"path": "VOID.app/Contents/_CodeSignature/CodeResources",
 			"size": 3165,
-			"sha256": "661c435249177ea753f75b77e48a35f3e72a6aa0cb530783c41086c744c03256",
-			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/void-0.50/661c435249177ea7-CodeResources"
+			"sha256": "f7f8bbc4873bbb47dc44317038920188f812aa0b2432d4a790463fc3337fa460",
+			"url": "https://github.com/Vibrant-Studios-Interactive/vibrant-games-builds/releases/download/void-0.51/f7f8bbc4873bbb47-CodeResources"
 		}
 	]
 }
